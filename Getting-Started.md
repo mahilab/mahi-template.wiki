@@ -1,3 +1,10 @@
+The MAHI Lab (mainly Evan) has created several main libraries that take care of many of the cumbersome parts of code creation. These libraries are segmented so that you can include just what you need in your library or experiment. The available libraries you will likely use are named with the convention mahi-{descriptor} and are described below
+
+  * **[mahi-util][1]**: basic utilities necessary for most programs, i.e. command-line arguments support, logging, time, etc.
+  * **[mahi-com][2]**: communication protocols, i.e. serial, TCP, UDP, MelShare, etc.
+  * **[mahi-daq][3]**: to interface with many daqs we have in the lab, i.e. [Qaunser Q2][5], [Quanser Q8][6], [NI myRIO][7], [Sensoray][8]
+  * **[mahi-gui][4]**: to make guis for any application including real-time plotting, experiment interface, hardware dashboards, etc.
+
 There are several ways to download and install all of the software you need to get started. One of the easiest ways to get started is to use **Chocolatey**.
 
 ## Chocolatey
@@ -62,4 +69,11 @@ Of course, there are reasons you may want to compile MEL statically. For instanc
 >**Note:** If you choose to compile and link MEL statically, you will need to read through MEL's `CMakeLists.txt` to figure out which libraries MEL is linking against, and link against these in your own application. In addition, your project MUST define the preprocessor variable `MEL_STATIC` (e.g. by adding `add_definitions(-DMEL_STATIC)` to your own `CMakeLists.txt`).
 
 -->
-
+[1]:https://github.com/mahilab/mahi-util
+[2]:https://github.com/mahilab/mahi-com
+[3]:https://github.com/mahilab/mahi-daq
+[4]:https://github.com/mahilab/mahi-gui
+[5]:https://www.quanser.com/products/q2-usb-data-acquisition-device/
+[6]:https://www.quanser.com/products/q8-usb-data-acquisition-device/
+[7]:https://www.ni.com/en-us/shop/engineering-education/portable-student-devices/myrio-student-embedded-device/what-is-myrio.html
+[8]:http://www.sensoray.com/PCI_Express_digital_output_826.htm

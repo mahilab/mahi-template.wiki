@@ -2,23 +2,23 @@ There are several ways to download and install all of the software you need to g
 
 ## Chocolatey
 
-To get started, download and install [Chocolatey](https://chocolatey.org/), a package manager for Windows similar to Linux's `apt-get`. Throughout this guide we will use Chocolatey to install most of our needed software, *but a direct link will always be provided to download and install software manually if you prefer*.
+To get started, download and install [Chocolatey](https://chocolatey.org/), a package manager for Windows similar to Linux's `apt-get`. Throughout this guide, we will use Chocolatey to install most of our needed software, *but a direct link will always be provided to download and install the software manually if you prefer*.
 
->**Note:** Always run Chocolatey from an **Administrator** Command Prompt or PowerShell terminal. You can do this by right clicking the Desktop, Start Menu, or Taskbar icon for the terminal and choosing `Run as Administrator`. Also, when installing command line tools, it may be necessary to restart you terminal before the tool will become visible.
+>**Note:** Always run Chocolatey from an **Administrator** Command Prompt or PowerShell terminal. You can do this by right-clicking the Desktop, Start Menu, or Taskbar icon for the terminal and choosing `Run as Administrator`. Also, when installing command-line tools, it may be necessary to restart your terminal before the tool will become usable.
 
 ## Git
 
-The first program we need is [Git](https://git-scm.com/downloads), which provides command line source control and an interface to GitHub so you can download and keep up-to-date with MEL. Download it using Chocolatey (`choco`):
+The first program we need is [Git](https://git-scm.com/downloads), which provides command-line source control and an interface to GitHub so you can download and keep up-to-date with MEL. Download it using Chocolatey (`choco`):
 
 ```shell
 > choco install git    # install git using Chocolatey
 > git --version        # make sure Git was installed correctly
 ```
 
-Let's use Git to download all of MEL's source code. Open a terminal in the location you wish to keep MEL (the recommended location is `C:/Git/`) and run the following command:
+Let's use Git to download all of `mahi-util`'s source code. Open a terminal in the location you wish to keep MEL (the recommended location is `C:/Git/`) and run the following command:
 
 ```shell
-> git clone https://github.com/mahilab/MEL    # make local copy of the MEL master repository
+> git clone https://github.com/mahilab/mahi-util    # make local copy of the mahi-util master repository
 ```
 
 Git will download a local copy of all of MEL's source code to your computer. Changes you make to this copy are your own, and will not affect the master repository unless they are submitted for a pull request and accepted.

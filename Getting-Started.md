@@ -5,6 +5,11 @@ The MAHI Lab (mainly Evan) has created several main libraries that take care of 
   * **[mahi-daq][3]**: to interface with many daqs we have in the lab, i.e. [Qaunser Q2][5], [Quanser Q8][6], [NI myRIO][7], [Sensoray][8]
   * **[mahi-gui][4]**: to make guis for any application including real-time plotting, experiment interface, hardware dashboards, etc.
 
+You might not need to directly edit the libraries above, but it is good to know how to find them and navigate through them so that you can use them effectively. Also, the examples provided in these libraries are a great resource to see how the features work, so it is nice to have those available.
+
+---
+## Getting started
+
 There are several ways to download and install all of the software you need to get started. One of the easiest ways to get started is to use **Chocolatey**.
 
 ## Chocolatey
@@ -22,14 +27,6 @@ The first program we need is [Git](https://git-scm.com/downloads), which provide
 > git --version        # make sure Git was installed correctly
 ```
 
-Let's use Git to download all of `mahi-util`'s source code. Open a terminal in the location you wish to keep MEL (the recommended location is `C:/Git/`) and run the following command:
-
-```shell
-> git clone https://github.com/mahilab/mahi-util    # make local copy of the mahi-util master repository
-```
-
-Git will download a local copy of all of MEL's source code to your computer. Changes you make to this copy are your own, and will not affect the master repository unless they are submitted for a pull request and accepted.
-
 ## CMake
 
 MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the automatic generation of C/C++ build files from MEL's source code. These "build files" could be a number of things depending on the target hardware and/or compiler being used with MEL. For example, when using Quanser hardware, MEL must be compiled with Microsoft Visual C++ (MSVC), so we use CMake to generate a Visual Studio solution `.sln` file from MEL's source files. Likewise, when using National Instruments Linux Real-Time hardware, MEL must be compiled using NI's GNU-based cross-compiler which is incompatible with MSVC or Visual Studio, so we generate a `.ninja` file to use with the cross-platform build tool Ninja. Go ahead and install CMake using `choco`:
@@ -39,8 +36,35 @@ MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the au
 > cmake --version                                                 # make sure CMake was installed correctly
 ```
 
-### Next: [[Native Windows DAQ Users (Quanser and NI DAQmx)|Building MEL for Windows]]
-### Next: [[NI Linux Real-Time Device Users (myRIO and cRIO)|Installing NI Software]]
+## Compiler
+
+We recommend using MSVC as your C++ compiler. There are other options on Windows ([gcc](http://www.mingw.org/), [clang](clang.llvm.org/docs/index.html)), with each providing their own implementations, optimizations, and even some differing features, but most of our codebase has been developed with MSVC in mind.
+
+You will need a compatible Microsoft Visual C++ (MSVC) compiler. While other compilers exist (MinGW, Clang, etc.), the majority of the hardware API's MEL leverages were built with MSVC and thus can only be linked against under MSVC. You have two options for aquiring MSVC:
+
+1. Download the the minimum required [build tools](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16) (recommended for mahi-lib-flavored [[VS Code|Setting up a Visual Stido Code IDE]])
+```shell
+> choco install visualstudio2019buildtools
+```
+2. Download the full [Visual Studio Community IDE](https://visualstudio.microsoft.com/downloads/)
+```shell
+> choco install visualstudio2019community
+```
+
+## Visual Studio Code (optional)
+We recommend using [Visual Studio Code](https://code.visualstudio.com/) to do your code editing. It is an extremely popular code editor that works on Windows, Linux, and macOS, and has a ton of extensions and support so that you can do just about what ever you want in any language. 
+
+```shell
+> choco install vscode # install Visual Studio Code
+> code --version       # make sure Visual Studio Code was installed properly
+```
+
+> **Visual Studio Code** is a different product than **Visual Studio**! If you are installing Visual Studio Code without chocolatey, make sure you are getting **Visual Studio Code** (It is a blue icon) instead of Visual Studio (It has a purple icon).
+
+We will touch more on the Visual Studio Code enviromnet in the section [[Setting up a Visual Studio Code IDE|Setting Up a Visual Studio Code IDE]].
+
+### Next (optional): [[Setting up a Visual Studio Code IDE|Setting Up a Visual Studio Code IDE]]
+### After: [[Building mahi-util|Building mahi-util]]
 
 
 

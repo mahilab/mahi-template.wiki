@@ -64,5 +64,3 @@ Now you can proceed to compile your project:
 ```
 
 You should be able to immediately run your executable!
-
-### Next: [[Making an Experiment - Part 1 - Outline the Experiment|Making an Experiment - Part 1 - Outline the Experiment]]

@@ -1,3 +1,5 @@
+### Previous: [[Getting Started|Getting Started]]
+
 For mahi-lib based projects, we recommend using a lightweight text editor over full blown IDEs like Visual Studio or Eclipse. While these IDEs provide a number of features which are undoubtedly useful, it's is unlikely that you will benefit from the added complexity. Furthermore, it is very easy for your projects to become tightly integrated with the IDE itself, making future migrations difficult.
 
 We recommend using [Visual Studio Code](https://code.visualstudio.com/) (not to be confused with [Visual Studio](https://visualstudio.microsoft.com/) proper). VS Code is similar to text editors like Sublime and Atom, but provides a number of features and extensions which make it well suited for small scale CMake based C++ development. 
@@ -47,3 +49,5 @@ The [mahi-template](https://github.com/mahilab/mahi-template) is already configu
 The template Variants and Kits are can be defined in two files in the `.vscode` folder: `cmake-kits.json` and `cmake-variants.yaml`. It is not required to use these files, but feel free to expand the Variants as your CMake project options grow.
 
 You're now ready to start developing mahi-lib based apps! From VS Code you have everything at your fingertips, and should no longer have to execute CMake commands from the terminal. Finally note that a handful of useful CMake Tools commands can be accessed via the command palette with Ctrl+Shift+P and by typing "cmake".
+
+### Next: [[Building mahi-util|Building mahi-util]]

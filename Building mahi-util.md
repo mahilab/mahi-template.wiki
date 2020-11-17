@@ -1,3 +1,4 @@
+### Previous: [[Getting Started|Getting Started]]
 
 **Note:** These steps are not required for using mahi-util as a part of your code-base, but this process will build the examples for you, and will give you an opportunity to explore the 
 
@@ -67,4 +68,4 @@ Under the hood, this calls the MSVC compiler to build mahi-util in the `Release`
 
 >**Note:** If you decided to install the VS Code, then you can do these steps using commands there instead. See [[Setting Up a Visual Studio Code IDE|Setting Up a Visual Studio Code IDE]] for more details
 
-### Next: [[Creating MEL Projects|Creating MEL Projects]]
+### Next: [[Creating mahi-lib based projects|Creating mahi-lib based projects]]

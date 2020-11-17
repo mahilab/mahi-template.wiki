@@ -1,6 +1,6 @@
 ### Previous: [[Timing Elements|Making an Experiment - Part 5_5 - Timing Elements]]
 
-# Timing Elements
+# Collecting Data
 
 ---
 
@@ -33,7 +33,7 @@ struct CollectData{
 };
 ```
 
-We can then just make a single variable of type `std::vector<CollectData>` to store all of our information. See how this is done in the [example](https://github.com/mahilab/mahi-template/blob/main/test/test_timing_elements.cpp) below.
+We can then just make a single variable of type `std::vector<CollectData>` to store all of our information. See how this is done in the [example](https://github.com/mahilab/mahi-template/blob/main/test/test_collecting_data.cpp) below.
 
 > **Note**: Of course, I still create the inefficient vectors in this example program, but this is just to input to the struct. They would be coming in as the user would be inputting data, so you would only have one at a time in reality.
 

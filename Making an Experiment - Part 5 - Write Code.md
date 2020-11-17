@@ -11,4 +11,4 @@ Now that we have the setup ready to go, I would start by testing individual chun
 5.7 [[Saving Data|Making an Experiment - Part 5_7 - Saving Data]]  
 5.8 [[Put it together|Making an Experiment - Part 5_8 - Put it together]]  
 
-> Note: When you run your CMakeLists.txt file, it will output all of your files from the test directory into build/test/Release, and it will output your experiment code into build/Release
+> Note: When you run CMAKE with your main CMakeLists.txt file, it will output all of your files from the test directory into build/test/Release, and it will output your experiment code into build/Release

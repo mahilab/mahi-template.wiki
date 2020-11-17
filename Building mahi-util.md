@@ -26,7 +26,7 @@ Open a powerhsell terminal (or use the one from before) and navigate to the root
 > mkdir build  # make new directory for our out-of-place build
 > cd build     # change directory to ./mahi-util/build
 ```
-> **Note:** Here we have named our build folder `build`. We could have named this folder anything, and if you plan to build MEL for multiple devices/platforms, it's suggested you use a unique name such as `build-quanser`, `build-myrio`, etc.
+> **Note:** Here we have named our build folder `build`. We could have named this folder anything, and if you plan to build your work for multiple devices/platforms, it's suggested you use a unique name such as `build-quanser`, `build-myrio`, etc.
 
 ```shell
 > cmake .. -G "Visual Studio 16 2019" -A x64         # 64-bit compile (you probably want this)

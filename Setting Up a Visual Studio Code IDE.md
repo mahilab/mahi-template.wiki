@@ -32,7 +32,7 @@ There are three extensions you will need to develop effectively for C++:
 
 You may also choose to install a new theme. Good options include Dracula Official, One Dark Pro, and Material Theme.
 
-### MEL Template Usage
+### mahi-template usage
 
 The [mahi-template](https://github.com/mahilab/mahi-template) is already configured to work with VS Code and the installed extensions. Make a local copy of the template anywhere you like and open the folder in VS Code. The main areas of interest are:
 

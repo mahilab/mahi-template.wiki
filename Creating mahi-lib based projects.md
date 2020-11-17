@@ -6,7 +6,7 @@
 
 Now you have the mahi-util library built and installed, it's time to create your own project which uses it. Here's a typical C++ folder structure and `CMakeLists.txt` you can start with:
 
->**Note:** You can save yourself some time by downloading the provided **[project template](https://github.com/mahilab/MEL/tree/master/template).**
+>**Note:** You can save yourself some time by downloading the provided **[project template](https://github.com/mahilab/mahi-template/).**
 
 ```shell
 MyProject             # top level of your project
@@ -54,7 +54,7 @@ To generate your project build files, open a command prompt at the top level of 
 ```shell
 > mkdir build                      # make build directory if it doesn't exist
 > cd build                         # change directory to ./build
-> cmake .. -G "GENERATOR STRING"   # call cmake with same generator used for MEL
+> cmake .. -G "GENERATOR STRING"   # call cmake with same generator used for mahi-util
 ```
 
 Now you can proceed to compile your project:

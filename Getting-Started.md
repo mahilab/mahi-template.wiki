@@ -20,7 +20,7 @@ To get started, download and install [Chocolatey](https://chocolatey.org/), a pa
 
 ## Git
 
-The first program we need is [Git](https://git-scm.com/downloads), which provides command-line source control and an interface to GitHub so you can download and keep up-to-date with MEL. Download it using Chocolatey (`choco`):
+The first program we need is [Git](https://git-scm.com/downloads), which provides command-line source control and an interface to GitHub so you can download and keep up-to-date with mahi-libs. Download it using Chocolatey (`choco`):
 
 ```shell
 > choco install git    # install git using Chocolatey
@@ -29,7 +29,7 @@ The first program we need is [Git](https://git-scm.com/downloads), which provide
 
 ## CMake
 
-MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the automatic generation of C/C++ build files from MEL's source code. These "build files" could be a number of things depending on the target hardware and/or compiler being used with MEL. For example, when using Quanser hardware, MEL must be compiled with Microsoft Visual C++ (MSVC), so we use CMake to generate a Visual Studio solution `.sln` file from MEL's source files. Likewise, when using National Instruments Linux Real-Time hardware, MEL must be compiled using NI's GNU-based cross-compiler which is incompatible with MSVC or Visual Studio, so we generate a `.ninja` file to use with the cross-platform build tool Ninja. Go ahead and install CMake using `choco`:
+mahi-libs uses a very popular tool called [CMake](https://cmake.org/) to handle the automatic generation of C/C++ build files from mahi-libs source code. These "build files" could be a number of things depending on the target hardware and/or compiler being used with mahi-libs. For example, when using Quanser hardware, mahi-libs must be compiled with Microsoft Visual C++ (MSVC), so we use CMake to generate a Visual Studio solution `.sln` file from mahi-libs source files. Likewise, when using National Instruments Linux Real-Time hardware, mahi-libs must be compiled using NI's GNU-based cross-compiler which is incompatible with MSVC or Visual Studio, so we generate a `.ninja` file to use with the cross-platform build tool Ninja. Go ahead and install CMake using `choco`:
 
 ```shell
 > choco install cmake --installargs 'ADD_CMAKE_TO_PATH=System'    # install CMake, adding it to the system PATH
@@ -40,7 +40,7 @@ MEL uses a very popular tool called [CMake](https://cmake.org/) to handle the au
 
 We recommend using MSVC as your C++ compiler. There are other options on Windows ([gcc](http://www.mingw.org/), [clang](clang.llvm.org/docs/index.html)), with each providing their own implementations, optimizations, and even some differing features, but most of our codebase has been developed with MSVC in mind.
 
-You will need a compatible Microsoft Visual C++ (MSVC) compiler. While other compilers exist (MinGW, Clang, etc.), the majority of the hardware API's MEL leverages were built with MSVC and thus can only be linked against under MSVC. You have two options for aquiring MSVC:
+You will need a compatible Microsoft Visual C++ (MSVC) compiler. While other compilers exist (MinGW, Clang, etc.), the majority of the hardware API's mahi-libs leverages were built with MSVC and thus can only be linked against under MSVC. You have two options for aquiring MSVC:
 
 1. Download the the minimum required [build tools](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16) (recommended for mahi-lib-flavored [[VS Code|Setting up a Visual Stido Code IDE]])
 ```shell

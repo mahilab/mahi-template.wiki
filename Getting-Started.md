@@ -46,7 +46,7 @@ You will need a compatible Microsoft Visual C++ (MSVC) compiler. While other com
 ```shell
 > choco install visualstudio2019buildtools
 ```
-2. Download the full [Visual Studio Community IDE](https://visualstudio.microsoft.com/downloads/)
+*OR* 2. Download the full [Visual Studio Community IDE](https://visualstudio.microsoft.com/downloads/)
 ```shell
 > choco install visualstudio2019community
 ```

@@ -23,7 +23,11 @@ Now open VS Code! We recommended watching these [introductory videos](https://co
 There are three extensions you will need to develop effectively for C++:
 
 1. **C/C++** - Extension from Microsoft offering code completion, IntelliSense, debuging, etc. ([documentation](https://code.visualstudio.com/docs/languages/cpp))
+
+Note: For projects interfacing with CadADi, you need to use version 1.22.11 or earlier. I'd recommend during off Auto Update to ensure this does not change without your knowledge.
 2. **CMake Tools** - Extension which integrates CMake with VS Code and C/C++ extension ([documentation](https://vector-of-bool.github.io/docs/vscode-cmake-tools/index.html#))
+Note: For projects interfacing with CadADi, you need to use version 1.19.52 or earlier. I'd recommend during off Auto Update to ensure this does not change without your knowledge.
+
 3. **CMake** - A simple syntax highlighter for CMake files
 
 <!-- [[images/vs_code_ex.png|height = 150px]] -->

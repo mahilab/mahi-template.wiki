@@ -46,6 +46,8 @@ You will need a compatible Microsoft Visual C++ (MSVC) compiler. While other com
 
 Go to this [Microsoft Visual Studio Download Link](https://visualstudio.microsoft.com/downloads/), scroll down to "Tools for Visual Studio", and click "Build Tools for Visual Studio 2022" (or later than 2022 if this is in the future).
 
+Build Tools for Visual Studio 2019 are located [here](https://github.com/mahilab/mahi-mpc/tree/8a6c2928b4b7d8d46d4fa5b88305b420e2b7daa2/misc) and should be used in projects that rely on CasADi due to compatibility. 
+
 ## Visual Studio Code (optional)
 We recommend using [Visual Studio Code](https://code.visualstudio.com/) to do your code editing. It is an extremely popular code editor that works on Windows, Linux, and macOS, and has a ton of extensions and support so that you can do just about what ever you want in any language. 
 

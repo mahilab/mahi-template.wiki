@@ -35,6 +35,7 @@ mahi-libs uses a very popular tool called [CMake](https://cmake.org/) to handle 
 > choco install cmake --installargs 'ADD_CMAKE_TO_PATH=System'    # install CMake, adding it to the system PATH
 > cmake --version                                                 # make sure CMake was installed correctly
 ```
+* restart your computer after installing cmake before running cmake --version
 
 ## Compiler
 

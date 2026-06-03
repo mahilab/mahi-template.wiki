@@ -36,6 +36,16 @@ or
 > cmake .. -G "Visual Studio 16 2019" -A Win32       # 32-bit compile
 ```
 
+In the event you are using a newer version of cmake and get an error during compiling, you can use the following commands to force the use of an older version of cmake to avoid the configuration error.
+
+```shell
+> cmake -S .. -B . -G "Visual Studio 16 2019" -A x64 "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"      # 64-bit compile (you probably want this)
+```
+or
+```shell
+> cmake -S .. -B . -G "Visual Studio 16 2019" -A x64 "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"       # 32-bit compile
+```
+
 Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "[GENERATOR STRING]"` sets the generator, and `-A [PLATFORM]` defines the target platform you are developing for. CMake:
 
 The CMake output should look something like this:

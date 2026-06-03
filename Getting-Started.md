@@ -56,6 +56,7 @@ We recommend using [Visual Studio Code](https://code.visualstudio.com/) to do yo
 > choco install vscode # install Visual Studio Code
 > code --version       # make sure Visual Studio Code was installed properly
 ```
+* after installing vscode, restart your computer before running code --version
 
 > **Visual Studio Code** is a different product than **Visual Studio**! If you are installing Visual Studio Code without chocolatey, make sure you are getting **Visual Studio Code** (It is a blue icon) instead of Visual Studio (It has a purple icon).
 

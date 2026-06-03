@@ -14,7 +14,7 @@ There are several ways to download and install all of the software you need to g
 
 ## Chocolatey
 
-To get started, download and install [Chocolatey](https://chocolatey.org/), a package manager for Windows similar to Linux's `apt-get`. Throughout this guide, we will use Chocolatey to install most of our needed software, *but a direct link will always be provided to download and install the software manually if you prefer*.
+To get started, download and install [Chocolatey][9], a package manager for Windows similar to Linux's `apt-get`. Throughout this guide, we will use Chocolatey to install most of our needed software, *but a direct link will always be provided to download and install the software manually if you prefer*.
 
 >**Note:** Always run Chocolatey from an **Administrator** Command Prompt or PowerShell terminal. You can do this by right-clicking the Desktop, Start Menu, or Taskbar icon for the terminal and choosing `Run as Administrator`. Also, when installing command-line tools, it may be necessary to restart your terminal before the tool will become usable.
 
@@ -98,3 +98,4 @@ Of course, there are reasons you may want to compile MEL statically. For instanc
 [6]:https://www.quanser.com/products/q8-usb-data-acquisition-device/
 [7]:https://www.ni.com/en-us/shop/engineering-education/portable-student-devices/myrio-student-embedded-device/what-is-myrio.html
 [8]:http://www.sensoray.com/PCI_Express_digital_output_826.htm
+[9]:https://chocolatey.org/install?_gl=1*oqy8ip*_ga*MTk4NzA1MDgzNy4xNzgwNTAwMjAx*_ga_0WDD29GGN2*czE3ODA1MDAyMDEkbzEkZzEkdDE3ODA1MDAyMTUkajQ2JGwwJGgw

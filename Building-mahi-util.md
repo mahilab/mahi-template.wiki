@@ -31,10 +31,12 @@ Open a powerhsell terminal (or use the one from before) and run the following co
 
 ```shell
 > cmake .. -G "Visual Studio 16 2019" -A x64         # 64-bit compile (you probably want this)
+> cmake --build . --config Release
 ```
 or
 ```shell
 > cmake .. -G "Visual Studio 16 2019" -A Win32       # 32-bit compile
+> cmake --build . --config Release
 ```
 
 In the event you are using a newer version of cmake and get an error during compiling, you can use the following commands to force the use of an older version of cmake to avoid the configuration error.

@@ -43,11 +43,9 @@ We recommend using MSVC as your C++ compiler. There are other options on Windows
 
 You will need a compatible Microsoft Visual C++ (MSVC) compiler. While other compilers exist (MinGW, Clang, etc.), the majority of the hardware API's mahi-libs leverages were built with MSVC and thus can only be linked against under MSVC. You have two options for aquiring MSVC:
 
-1. Download the the minimum required [build tools](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16) (recommended for mahi-lib-flavored [[VS Code|Setting up a Visual Stido Code IDE]])
+1. Download the the minimum required [build tools](https://github.com/mahilab/mahi-mpc/tree/8a6c2928b4b7d8d46d4fa5b88305b420e2b7daa2/misc) (recommended for mahi-lib-flavored [[VS Code|Setting up a Visual Stido Code IDE]]) and should be used in projects that rely on CasADi due to compatibility. 
 
-Go to this [Microsoft Visual Studio Download Link](https://visualstudio.microsoft.com/downloads/), scroll down to "Tools for Visual Studio", and click "Build Tools for Visual Studio 2022" (or later than 2022 if this is in the future).
-
-Build Tools for Visual Studio 2019 are located [here](https://github.com/mahilab/mahi-mpc/tree/8a6c2928b4b7d8d46d4fa5b88305b420e2b7daa2/misc) and should be used in projects that rely on CasADi due to compatibility. 
+Go to this Microsoft Visual Studio Download Link, scroll down to "Tools for Visual Studio", and click "Build Tools for Visual Studio 2019".
 
 ## Visual Studio Code (optional)
 We recommend using [Visual Studio Code](https://code.visualstudio.com/) to do your code editing. It is an extremely popular code editor that works on Windows, Linux, and macOS, and has a ton of extensions and support so that you can do just about what ever you want in any language. 

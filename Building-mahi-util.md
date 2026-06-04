@@ -20,9 +20,10 @@ From there, we recommend you open the folder `C:/Git/mahi-util` in the VS Code I
 
 ## Generating Build Files
 
-Open a powerhsell terminal (or use the one from before) and navigate to the root mahi-util folder (e.g. `cd C:/Git/mahi-util/)`) and run the following commands:
+Open a powerhsell terminal (or use the one from before) and run the following commands:
 
 ```shell
+> cd C:/Git/mahi-util/ # navigate to the mahi-util folder
 > mkdir build  # make new directory for our out-of-place build
 > cd build     # change directory to ./mahi-util/build
 ```

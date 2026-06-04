@@ -41,10 +41,14 @@ In the event you are using a newer version of cmake and get an error during comp
 
 ```shell
 > cmake -S .. -B . -G "Visual Studio 16 2019" -A x64 "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"      # 64-bit compile (you probably want this)
+> cmake --build . --config Release
+
 ```
 or
 ```shell
 > cmake -S .. -B . -G "Visual Studio 16 2019" -A Win32 "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"       # 32-bit compile
+> cmake --build . --config Release
+
 ```
 
 Breaking these commands down, `cmake ..` calls CMake and tells it to look one directory up for `CMakeLists.txt`, `-G "[GENERATOR STRING]"` sets the generator, and `-A [PLATFORM]` defines the target platform you are developing for. CMake:
